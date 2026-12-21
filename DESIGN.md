@@ -3,8 +3,8 @@ name: Massa Mãe – Pão Artesanal — design system
 based_on: Oura DESIGN.md (editorial, food, craft)
 colors:
   rust: "#A04030 (profile picture background)"
-  olive: "#1F2A1C (deep field green, added for contrast bands)"
-  wheat: "#E8B04A (accent on olive only)"
+  charcoal: "#1C1B19 (the black baking trays on the shelves)"
+  pine: "#D9B98A (light pine/plywood shelving of the shop, Google Maps photos jan 2025) — accent on charcoal and as shelf lines, never as a background"
   bg: "#FFFFFF"
 typography: Instrument Serif (display, italic for the slogan) + Work Sans
 ---
@@ -12,13 +12,16 @@ typography: Instrument Serif (display, italic for the slogan) + Work Sans
 ## Concept
 **Do grão ao pão** — they grow and mill ancient wheat in their own mill. The page follows the grain: field → mill → dough → oven, linked by a dotted line that draws itself as you scroll. The bio slogan opens the page word for word, and a "house rule" card explains why the bread is never sliced at the counter (from their own post).
 
+## v2 (21 dez 2026) — colours from the space
+The shop (Google Maps photos, jan 2025) is white walls and open shelving in light pine/plywood, with bread on black trays. v1 used an olive green that is not in the shop; v2 uses charcoal (the trays) for the dark bands and pine for accents, and the bread list now sits on pine "shelves" (thick pine bottom edges). Rust from the logo stays as the brand accent.
+
 ## Contrast (WCAG AA)
 | Pair | Ratio |
 |---|---|
 | white on rust #A04030 | 6.42 |
-| wheat #E8B04A on olive #1F2A1C | 7.64 |
-| white on olive | 14.93 |
-| ink #1F2A1C on white | 14.93 |
+| pine #D9B98A on charcoal #1C1B19 | 9.23 |
+| white on charcoal | 17.21 |
+| ink #1C1B19 on white | 17.21 |
 
 ## Motion
 motion.js v6: masked slogan lines, wide hero un-clips, dotted path draws with scroll, scroll-lit manifesto, staggered facts. Off under reduced motion.
