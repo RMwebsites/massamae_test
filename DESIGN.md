@@ -12,6 +12,9 @@ typography: Instrument Serif (display, italic for the slogan) + Work Sans
 ## Concept
 **Do grão ao pão** — they grow and mill ancient wheat in their own mill. The page follows the grain: field → mill → dough → oven, linked by a dotted line that draws itself as you scroll. The bio slogan opens the page word for word, and a "house rule" card explains why the bread is never sliced at the counter (from their own post).
 
+## v5 (22 dez 2026)
+Current design. Slogan on the logo rust, with grain, mill, dough and bread as one strip under it. Pine stays as the shelves under each bread. Every photo shows whole loaves, because the shop does not slice bread. "Pão alentejano" removed until confirmed. Signature motion: the four pictures appear in order, once.
+
 ## v2 (21 dez 2026) — colours from the space
 The shop (Google Maps photos, jan 2025) is white walls and open shelving in light pine/plywood, with bread on black trays. v1 used an olive green that is not in the shop; v2 uses charcoal (the trays) for the dark bands and pine for accents, and the bread list now sits on pine "shelves" (thick pine bottom edges). Rust from the logo stays as the brand accent.
 
