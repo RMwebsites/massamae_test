@@ -31,3 +31,6 @@ motion.js v6: masked slogan lines, wide hero un-clips, dotted path draws with sc
 
 ## Content rules applied
 Slogan verbatim from the bio ("Acreditamos em pão genuíno, saudável e sustentável"). Hours from the bio. Phone from Time Out (to confirm). Products only as the bio highlights name them ("Pães Diários", "Especiais do Dia"); the "pão alentejano" is marked [A CONFIRMAR].
+
+## Instagram match (25 Dec 2026), current
+The hand-drawn loaf of the logo draws itself on rust #A0402A and fills with a real crust (signature, once).
